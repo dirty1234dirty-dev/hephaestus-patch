@@ -9,7 +9,7 @@
   <img alt="MIT" src="https://img.shields.io/badge/license-MIT-22C55E?style=flat-square">
 </p>
 
-<p align="center"><a href="README.en.md">English</a> · <a href="README.md">繁體中文</a> · <b>简体中文</b></p>
+<p align="center"><a href="README.md">English</a> · <a href="README.zh-TW.md">繁體中文</a> · <b>简体中文</b></p>
 
 <!-- community-badges:start -->
 <p align="center">
@@ -135,7 +135,7 @@ cp -R hephaestus-patch .opencode/skills/hephaestus-patch
 ```text
 hephaestus-patch/
 ├── SKILL.md                        # 自动触发入口与工作流
-├── README.md                       # 使用说明
+├── README.md                     # 使用说明
 ├── LICENSE                         # MIT
 ├── assets/
 │   ├── banner.jpg              # 1600×500 系列 banner

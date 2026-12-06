@@ -241,6 +241,17 @@ If this skill saves you time, star the repository or share it with someone who n
 
 ---
 
+## Star history
+
+<p align="center">
+  <a href="https://star-history.com/#dirty1234dirty-dev/hephaestus-patch&Date">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=dirty1234dirty-dev/hephaestus-patch&type=Date&theme=dark">
+      <img src="https://api.star-history.com/svg?repos=dirty1234dirty-dev/hephaestus-patch&type=Date" alt="Star history of hephaestus-patch" width="600">
+    </picture>
+  </a>
+</p>
+
 <details>
 <summary>🔎 關鍵詞 / Keywords：開發協作 Agent Skill · 變更計畫 · 合併衝突 · 架構圖（點開展開）</summary>
 

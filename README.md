@@ -11,6 +11,15 @@
 
 <p align="center"><a href="README.en.md">English</a> · <b>繁體中文</b></p>
 
+<!-- community-badges:start -->
+<p align="center">
+  <a href="https://github.com/dirty1234dirty-dev/hephaestus-patch/graphs/contributors"><img alt="Contributors" src="https://img.shields.io/github/contributors/dirty1234dirty-dev/hephaestus-patch?style=flat-square"></a>
+  <a href="CONTRIBUTING.md"><img alt="PRs welcome" src="https://img.shields.io/badge/PRs-welcome-8B5CF6?style=flat-square"></a>
+  <a href="https://github.com/dirty1234dirty-dev/hephaestus-patch/discussions"><img alt="Discussions" src="https://img.shields.io/badge/discussions-open-4F9DFF?style=flat-square&logo=github"></a>
+  <a href="https://olithm.com/?utm_source=github&utm_medium=funding&utm_campaign=hephaestus-patch"><img alt="Sponsor OLITHM" src="https://img.shields.io/badge/sponsor-OLITHM-8B5CF6?style=flat-square"></a>
+</p>
+<!-- community-badges:end -->
+
 # Hephaestus Patch · 開發協作助手
 
 > Mousai Atelier（繆思工坊）系列第 08 個專案 · 由 [OLITHM](https://olithm.com/?utm_source=github&utm_medium=repo&utm_campaign=hephaestus-patch) 製作。
@@ -187,6 +196,28 @@ hephaestus-patch/
 </p>
 
 Mousai Atelier 是 [OLITHM](https://olithm.com/?utm_source=github&utm_medium=repo&utm_campaign=hephaestus-patch) 的開源 Agent Skills 系列。若你需要 LLM API 中轉、下載工具、自動化或客製技能，歡迎從官網開始。
+
+<!-- community:start -->
+## 貢獻者與社群
+
+<p align="center">
+  <a href="https://github.com/dirty1234dirty-dev/hephaestus-patch/graphs/contributors">
+    <img src="https://contrib.rocks/image?repo=dirty1234dirty-dev/hephaestus-patch&max=100&columns=14" alt="Hephaestus Patch · 工程交付工坊 貢獻者" />
+  </a>
+</p>
+
+[完整貢獻名單](https://github.com/dirty1234dirty-dev/hephaestus-patch/graphs/contributors) · [系列貢獻牆](https://github.com/dirty1234dirty-dev/dirty1234dirty-dev/blob/main/CONTRIBUTORS.md)
+
+這個技能由社群一起打磨：回報觸發錯誤、補充範例、修正文件，都會讓它更可靠。
+
+- [參與貢獻](CONTRIBUTING.md)：問題回報、文件修正、範例補充、PR
+- [行為準則](CODE_OF_CONDUCT.md)：讓討論保持專業與友善
+- [安全性政策](SECURITY.md)：漏洞請私下回報，不要開公開 Issue
+- [支援與贊助](SUPPORT.md)：取得協助、企業合作、贊助這個專案
+- [Discussions](https://github.com/dirty1234dirty-dev/hephaestus-patch/discussions)：提問、分享用法、投票選下一批功能
+
+如果這個專案幫你省下時間，歡迎按 Star、分享給需要的人，或透過 [olithm.com](https://olithm.com/?utm_source=github&utm_medium=repo&utm_campaign=hephaestus-patch) 支持後續維護。
+<!-- community:end -->
 
 ## 授權
 

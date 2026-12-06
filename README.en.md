@@ -73,6 +73,15 @@ Each project is one self-contained folder. Copy it into your agent's skills dire
 ```bash
 git clone https://github.com/dirty1234dirty-dev/hephaestus-patch.git
 
+<!-- community-badges:start -->
+<p align="center">
+  <a href="https://github.com/dirty1234dirty-dev/hephaestus-patch/graphs/contributors"><img alt="Contributors" src="https://img.shields.io/github/contributors/dirty1234dirty-dev/hephaestus-patch?style=flat-square"></a>
+  <a href="CONTRIBUTING.md"><img alt="PRs welcome" src="https://img.shields.io/badge/PRs-welcome-8B5CF6?style=flat-square"></a>
+  <a href="https://github.com/dirty1234dirty-dev/hephaestus-patch/discussions"><img alt="Discussions" src="https://img.shields.io/badge/discussions-open-4F9DFF?style=flat-square&logo=github"></a>
+  <a href="https://olithm.com/?utm_source=github&utm_medium=funding&utm_campaign=hephaestus-patch"><img alt="Sponsor OLITHM" src="https://img.shields.io/badge/sponsor-OLITHM-8B5CF6?style=flat-square"></a>
+</p>
+<!-- community-badges:end -->
+
 # Claude Code
 mkdir -p "$HOME/.claude/skills"
 cp -R hephaestus-patch ~/.claude/skills/hephaestus-patch
@@ -196,6 +205,28 @@ Mousai Atelier is a set of ten independent, auto-triggering Agent Skills. Each f
 | 08 | [**Hephaestus Patch** (this project)](https://github.com/dirty1234dirty-dev/hephaestus-patch) | Change plans, merge triage, diagrams, PR summaries |
 | 09 | [Telchine Rig](https://github.com/dirty1234dirty-dev/telchine-rig) | Blender / Maya / ZBrush routes, checklists, handoff |
 | 10 | [Metis Foundry](https://github.com/dirty1234dirty-dev/metis-foundry) | SKILL.md, triggers, routing tests, evaluation, maintenance |
+
+<!-- community:start -->
+## Contributors and community
+
+<p align="center">
+  <a href="https://github.com/dirty1234dirty-dev/hephaestus-patch/graphs/contributors">
+    <img src="https://contrib.rocks/image?repo=dirty1234dirty-dev/hephaestus-patch&max=100&columns=14" alt="Hephaestus Patch contributors" />
+  </a>
+</p>
+
+[Full contributor list](https://github.com/dirty1234dirty-dev/hephaestus-patch/graphs/contributors) · [Series contributors wall](https://github.com/dirty1234dirty-dev/dirty1234dirty-dev/blob/main/CONTRIBUTORS.md)
+
+This skill is polished by its community: trigger bug reports, extra examples, and documentation fixes all make it more reliable.
+
+- [Contributing](CONTRIBUTING.md): bug reports, documentation fixes, examples, and pull requests
+- [Code of Conduct](CODE_OF_CONDUCT.md): keep discussions professional and welcoming
+- [Security policy](SECURITY.md): report vulnerabilities privately, never in a public issue
+- [Support and sponsorship](SUPPORT.md): get help, discuss partnerships, sponsor the project
+- [Discussions](https://github.com/dirty1234dirty-dev/hephaestus-patch/discussions): ask questions, share usage, vote on the roadmap
+
+If this project saves you time, star it, share it with someone who needs it, or support maintenance through [olithm.com](https://olithm.com/?utm_source=github&utm_medium=repo&utm_campaign=hephaestus-patch).
+<!-- community:end -->
 
 ## License
 

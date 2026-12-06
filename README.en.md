@@ -11,7 +11,7 @@
   <a href="https://olithm.com/?utm_source=github&utm_medium=repo&utm_campaign=hephaestus-patch"><img alt="OLITHM" src="https://img.shields.io/badge/OLITHM-olithm.com-4F9DFF?style=flat-square&logo=googlechrome&logoColor=white"></a>
   <img alt="Agent Skill" src="https://img.shields.io/badge/Agent%20Skill-Mousai%20Atelier-8B5CF6?style=flat-square">
   <img alt="MIT" src="https://img.shields.io/badge/license-MIT-22C55E?style=flat-square">
-  <img alt="Version" src="https://img.shields.io/badge/version-1.0.1-blue?style=flat-square">
+  <img alt="Version" src="https://img.shields.io/badge/version-1.1.0-blue?style=flat-square">
 </p>
 
 <p align="center"><b>English</b> · <a href="README.md">繁體中文</a></p>

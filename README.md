@@ -195,3 +195,14 @@ Mousai Atelier 是 [OLITHM](https://olithm.com/?utm_source=github&utm_medium=rep
 ## English summary
 
 Hephaestus Patch is a standalone Agent Skill for developer collaboration. It produces reviewable change plans with impact maps, risks, rollback, and acceptance evidence; triages merge conflicts through a base/ours/theirs comparison; draws architecture, flow, sequence, ER, and state diagrams in Mermaid, SVG, or draw.io; builds self-contained interactive HTML prototypes; and writes PR summaries, review replies, and squash messages grounded in the net diff. It verifies artifacts mechanically and never claims unrun tests. It works without any other project in the series.
+
+---
+
+<details>
+<summary>🔎 關鍵詞 / Keywords：開發協作 Agent Skill · 變更計畫 · 合併衝突 · 架構圖（點開展開）</summary>
+
+**繁中**：開發協作技能、變更計畫 Agent Skill、技術變更計畫、合併衝突、三方對比、架構圖、流程圖、時序圖、Mermaid、draw.io、HTML 原型、PR 摘要、代碼審查意見
+
+**English**: developer workflow agent skill · technical change plan · merge conflict triage · three-way comparison · architecture diagrams · mermaid · drawio · interactive html prototype · pr summary
+
+</details>

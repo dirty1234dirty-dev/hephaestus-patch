@@ -206,3 +206,14 @@ MIT. See [LICENSE](LICENSE). You may use, modify, and redistribute this skill; k
 [OLITHM](https://olithm.com/?utm_source=github&utm_medium=repo&utm_campaign=hephaestus-patch) builds agent skills, LLM tooling, and cross-platform software. Visit [olithm.com](https://olithm.com/) for products, services, and support.
 
 If this skill saves you time, star the repository or share it with someone who needs it.
+
+---
+
+<details>
+<summary>🔎 關鍵詞 / Keywords：開發協作 Agent Skill · 變更計畫 · 合併衝突 · 架構圖（點開展開）</summary>
+
+**繁中**：開發協作技能、變更計畫 Agent Skill、技術變更計畫、合併衝突、三方對比、架構圖、流程圖、時序圖、Mermaid、draw.io、HTML 原型、PR 摘要、代碼審查意見
+
+**English**: developer workflow agent skill · technical change plan · merge conflict triage · three-way comparison · architecture diagrams · mermaid · drawio · interactive html prototype · pr summary
+
+</details>

@@ -9,7 +9,7 @@
   <img alt="MIT" src="https://img.shields.io/badge/license-MIT-22C55E?style=flat-square">
 </p>
 
-<p align="center"><a href="README.en.md">English</a> · <b>繁體中文</b></p>
+<p align="center"><a href="README.en.md">English</a> · <b>繁體中文</b> · <a href="README.zh-CN.md">简体中文</a></p>
 
 <!-- community-badges:start -->
 <p align="center">

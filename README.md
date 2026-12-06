@@ -18,6 +18,28 @@
 
 把需求、程式碼現況與 Git 狀態，整理成可執行的變更計畫、衝突解法、架構圖、HTML 原型與 PR 摘要。Mousai Atelier（繆思工坊）系列專案之一，單獨安裝即可使用。
 
+## OlithmRouter · 統一 LLM API 中轉站
+
+<div align="center">
+  <a href="https://olithm.com/?utm_source=github&utm_medium=repo&utm_campaign=hephaestus-patch">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/router-banner-dark.png">
+      <img src="assets/router-banner-light.png" alt="OlithmRouter — 統一 LLM API 中轉站：一個 Key 接入 GPT、Claude、Gemini" width="100%">
+    </picture>
+  </a>
+</div>
+
+本系列技能由 OLITHM 製作與維護；Agent 要穩定跑起來，還需要一個可靠的模型入口。[**OlithmRouter**](https://olithm.com/?utm_source=github&utm_medium=repo&utm_campaign=hephaestus-patch) 是 OLITHM 自營的 **統一 LLM API 中轉站**：**一個 API Key、一個 Base URL**，同一個域名原生支援 **OpenAI、Anthropic、Gemini** 三種協議，接入 GPT、Claude、Gemini、Grok、DeepSeek、GLM、Kimi 等模型。Codex、Claude Code、Gemini CLI、OpenCode 只改一行 Base URL 即可使用；穩定分組可用率 99%+，上游真出錯才自動切換，模型絕不降級，按量計費、逐條可查。
+
+<p>
+  <a href="https://olithm.com/?utm_source=github&utm_medium=repo&utm_campaign=hephaestus-patch"><img alt="官網" src="https://img.shields.io/badge/%E5%AE%98%E7%B6%B2-olithm.com-4F9DFF?style=flat-square&logo=googlechrome&logoColor=white"></a>
+  <a href="https://olithm.com/models?utm_source=github&utm_medium=repo&utm_campaign=hephaestus-patch"><img alt="模型廣場" src="https://img.shields.io/badge/%E6%A8%A1%E5%9E%8B%E5%BB%A3%E5%A0%B4-%E5%8D%B3%E6%99%82%E5%83%B9%E6%A0%BC-2EA043?style=flat-square"></a>
+  <a href="https://olithm.com/docs?utm_source=github&utm_medium=repo&utm_campaign=hephaestus-patch"><img alt="API 文檔" src="https://img.shields.io/badge/API%20%E6%96%87%E6%AA%94-%E5%BF%AB%E9%80%9F%E9%96%8B%E5%A7%8B-0A84FF?style=flat-square"></a>
+  <a href="https://github.com/dirty1234dirty-dev/OLAPIConnect"><img alt="Windows 客戶端" src="https://img.shields.io/badge/Windows%20%E5%AE%A2%E6%88%B6%E7%AB%AF-%E4%B8%80%E9%8D%B5%E9%85%8D%E7%BD%AE-0078D4?style=flat-square&logo=windows&logoColor=white"></a>
+</p>
+
+---
+
 ## 這是什麼
 
 工程協作最耗時的不是寫程式，而是讓別人相信你的改動是安全的：計畫沒有回滾、圖對不上程式、衝突解掉一半、原型在別人電腦打不開、PR 摘要看不出風險。

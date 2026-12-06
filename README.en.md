@@ -78,7 +78,7 @@ git clone https://github.com/dirty1234dirty-dev/hephaestus-patch.git
   <a href="https://github.com/dirty1234dirty-dev/hephaestus-patch/graphs/contributors"><img alt="Contributors" src="https://img.shields.io/github/contributors/dirty1234dirty-dev/hephaestus-patch?style=flat-square"></a>
   <a href="CONTRIBUTING.md"><img alt="PRs welcome" src="https://img.shields.io/badge/PRs-welcome-8B5CF6?style=flat-square"></a>
   <a href="https://github.com/dirty1234dirty-dev/hephaestus-patch/discussions"><img alt="Discussions" src="https://img.shields.io/badge/discussions-open-4F9DFF?style=flat-square&logo=github"></a>
-  <a href="https://olithm.com/?utm_source=github&utm_medium=funding&utm_campaign=hephaestus-patch"><img alt="Sponsor OLITHM" src="https://img.shields.io/badge/sponsor-OLITHM-8B5CF6?style=flat-square"></a>
+  <a href="https://www.olithm.com/me"><img alt="Sponsor OLITHM" src="https://img.shields.io/badge/sponsor-OLITHM-8B5CF6?style=flat-square"></a>
 </p>
 <!-- community-badges:end -->
 
@@ -225,7 +225,7 @@ This skill is polished by its community: trigger bug reports, extra examples, an
 - [Support and sponsorship](SUPPORT.md): get help, discuss partnerships, sponsor the project
 - [Discussions](https://github.com/dirty1234dirty-dev/hephaestus-patch/discussions): ask questions, share usage, vote on the roadmap
 
-If this project saves you time, star it, share it with someone who needs it, or support maintenance through [olithm.com](https://olithm.com/?utm_source=github&utm_medium=repo&utm_campaign=hephaestus-patch).
+If this project saves you time, star it, share it with someone who needs it, or support maintenance through [Buy Me a Coffee](https://buymeacoffee.com/dirty1234dj) or [olithm.com/me](https://www.olithm.com/me) (credit top-ups are usable through the OlithmRouter relay and count as sponsorship).
 <!-- community:end -->
 
 ## License

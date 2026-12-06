@@ -73,9 +73,11 @@ cp -R hephaestus-patch .opencode/skills/hephaestus-patch
 
 ## 演示
 
-[![Hephaestus Patch 主視覺](assets/demo.png)](assets/demo.mp4)
+<p align="center">
+  <a href="assets/demo.mp4"><img src="assets/demo.gif" alt="Hephaestus Patch 15 秒自動播放演示" width="100%"></a>
+</p>
 
-[觀看 15 秒演示影片](assets/demo.mp4)（MP4，1280×720，附原創環境音）
+GIF 會自動循環播放；[點擊開啟有聲 MP4](assets/demo.mp4)（1280×720，附原創環境音）。
 
 畫面為以生成式工具製作的原創示意，用來說明工作流與交付型態；影片由主視覺的慢速運鏡、功能字幕與進度條構成，不是實際軟體介面，也不含第三方商標圖像或素材。
 
@@ -107,7 +109,8 @@ hephaestus-patch/
 ├── assets/
 │   ├── banner.jpg              # 1600×500 系列 banner
 │   ├── demo.png                    # 1792×1024 主視覺
-│   └── demo.mp4                    # 15 秒、720p 演示影片
+│   ├── demo.mp4                    # 15 秒、720p 演示影片（有聲）
+│   └── demo.gif                    # 15 秒自動播放 GIF（8 fps）
 ├── references/
 │   ├── change-plan.md              # 計畫骨架、影響圖、原型交付規格
 │   ├── diagram-recipes.md          # 格式選擇、五類圖、版面與驗證

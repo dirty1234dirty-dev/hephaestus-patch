@@ -3,7 +3,7 @@ name: hephaestus-patch
 description: "把需求、現有程式碼與 Git 狀態整理成可執行的技術變更計畫、合併衝突解法、架構與流程圖、可互動 HTML 原型與 PR 摘要，附影響範圍、風險、回滾與驗證證據。Use when the user asks for a technical change plan, merge conflict triage with a three-way comparison, architecture or sequence diagrams in draw.io or Mermaid, an interactive HTML prototype, a PR summary, or review comments. 觸發詞：技術變更計畫、變更計畫、合併衝突、架構圖、流程圖、時序圖、原型、PR、審查意見、代碼審查、draw.io、mermaid、svg圖、影響範圍、html原型、重構、三方對比、技術方案。"
 license: MIT
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   language: "zh-TW"
   tags: [change-plan, merge-conflict, architecture-diagram, prototype, pr-review]
 ---

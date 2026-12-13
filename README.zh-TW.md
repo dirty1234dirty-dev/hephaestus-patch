@@ -6,7 +6,7 @@
   <a href="https://github.com/dirty1234dirty-dev/hephaestus-patch"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-hephaestus--patch-0D1117?style=flat-square&logo=github&logoColor=white"></a>
   <a href="https://olithm.com/?utm_source=github&utm_medium=repo&utm_campaign=hephaestus-patch"><img alt="OLITHM" src="https://img.shields.io/badge/OLITHM-olithm.com-FB923C?style=flat-square&logo=googlechrome&logoColor=white"></a>
   <img alt="Agent Skill" src="https://img.shields.io/badge/Agent%20Skill-Mousai%20Atelier-8B5CF6?style=flat-square">
-  <img alt="MIT" src="https://img.shields.io/badge/license-MIT-22C55E?style=flat-square">
+  <img alt="AGPL-3.0" src="https://img.shields.io/badge/license-AGPL--3.0-3DA639?style=flat-square">
 </p>
 
 <p align="center"><a href="README.md">English</a> · <b>繁體中文</b> · <a href="README.zh-CN.md">简体中文</a></p>
@@ -136,7 +136,7 @@ cp -R hephaestus-patch .opencode/skills/hephaestus-patch
 hephaestus-patch/
 ├── SKILL.md                        # 自動觸發入口與工作流
 ├── README.md                     # 使用說明
-├── LICENSE                         # MIT
+├── LICENSE                         # AGPL-3.0
 ├── assets/
 │   ├── banner.jpg              # 1600×500 系列 banner
 │   ├── demo.png                    # 1792×1024 主視覺
@@ -221,7 +221,7 @@ Mousai Atelier 是 [OLITHM](https://olithm.com/?utm_source=github&utm_medium=rep
 
 ## 授權
 
-本專案以 MIT 授權發布。可商用、可修改、可再發布；所有文字、示例與程式均為原創，專案內不含其他專案的程式碼，也不標註來源。再發布時請保留本專案的授權聲明。
+本專案以 GNU AGPL-3.0 授權發布。可商用、可修改、可再發布；所有文字、示例與程式均為原創，專案內不含其他專案的程式碼，也不標註來源。若將修改版作為網路服務提供，必須依 AGPL 提供對應原始碼。
 
 ## English summary
 

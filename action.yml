@@ -1,0 +1,38 @@
+name: Install Hephaestus Patch Skill
+description: Install the Hephaestus Patch Agent Skill into Claude Code, Codex, Qoder, OpenCode, or any Agent Skills directory.
+author: OLITHM
+branding:
+  icon: git-pull-request
+  color: red
+inputs:
+  destination:
+    description: Skills directory that receives the skill folder. Relative paths resolve from the workspace.
+    required: false
+    default: .claude/skills
+  name:
+    description: Folder name for the installed skill.
+    required: false
+    default: hephaestus-patch
+runs:
+  using: composite
+  steps:
+    - name: Copy skill bundle
+      shell: bash
+      env:
+        INPUT_DESTINATION: ${{ inputs.destination }}
+        INPUT_NAME: ${{ inputs.name }}
+      run: |
+        set -euo pipefail
+        root="${INPUT_DESTINATION}"
+        case "${root}" in
+          /*|[A-Za-z]:/*) ;;
+          *) root="${GITHUB_WORKSPACE}/${root}" ;;
+        esac
+        target="${root}/${INPUT_NAME}"
+        mkdir -p "${root}"
+        rm -rf "${target}"
+        mkdir -p "${target}"
+        cp -R "${GITHUB_ACTION_PATH}/." "${target}/"
+        rm -rf "${target}/.git" "${target}/.github" "${target}/action.yml"
+        test -f "${target}/SKILL.md"
+        echo "Installed ${INPUT_NAME} into ${target}"
